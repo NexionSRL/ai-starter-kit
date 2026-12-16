@@ -1,0 +1,36 @@
+# Tested on
+
+What the kit did in each assistant, on a demo mailbox filled with invented mail (a 15-person heating and cooling company). Assistants change often, so check on your own plan before relying on a row.
+
+## The setup and the run it writes
+
+Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with Outlook, on the demo mailbox: 116 received and 20 sent emails of 30 days, one draft of the owner, his own category "Client A" on three emails. Every result was checked in the mailbox itself, not in the assistant's report.
+
+- **Setup:** four rounds, each answered in one line, about six minutes from the paste to the written prompt. It changed nothing. The connector does not show an email's categories in search results, so the setup asked for the owner's own. The fixed part of the prompt it wrote was the kit's text word for word, twice.
+- **First run, by hand:** about eight minutes without a question, 64 emails of one week. 22 "Needs me", 2 "Undecided", 2 "Suspicious", 38 archived (8 with "Finance"), nine drafts, all with "AI Draft" and none on the owner's own draft, "Waiting" on four sent emails (one of them twelve days old), the brief emailed, the memory draft created with the profile, the rules and the notes. "Client A" stayed on all three emails. A sender the profile listed as cold sales stayed in the Inbox as "Undecided", because the calendar holds an appointment with him.
+- **Second run, by hand,** after three new emails, three sent ones and two of the assistant's drafts removed: about two minutes. It sorted only the new emails, took "Waiting" off the question that was answered, wrote a new forward draft to the colleague a reply named, noted the two things the owner had done himself, and sent no second brief.
+- **Corrections in the chat:** two became rules in the memory draft, one tag came off two emails, and one of the assistant's own drafts was deleted on request (it went to Deleted Items).
+- **Setup run again** (about six minutes): it found the memory draft, said how the tags had worked, and proposed only what to change: the rule moved into the profile, one new route from what the owner had forwarded himself, one kind of draft dropped because he had deleted it twice.
+- **As a scheduled task:** at the end of the setup the assistant created the hourly task itself when asked. Started with "Run now" on a fresh mailbox, it ran in the cloud with nobody in the chat and no approval: in about five minutes it had tagged, archived, written eight drafts and its memory, and sent no brief, because the hour of the brief had not come.
+
+## Which assistant, which mailbox
+
+| Assistant | Outlook (Microsoft 365) | Gmail | Other mail servers (IMAP) |
+|---|---|---|---|
+| Claude (claude.ai) | Works: the runs above. The connector cannot create mail folders, which the kit does not need | Not run with this version; the connector sets labels | No connector: forward to Gmail or Outlook |
+| ChatGPT | Not run with this version. Creating, setting and removing categories worked when tried tool by tool | Not run with this version | No connector |
+| Gemini | No connector | Not run with this version | No connector |
+| Copilot in Outlook | Analyses the mailbox, declines to change it | Not applicable | Not applicable |
+| Grok | Not tested | Not tested | Not tested |
+
+## Scheduled runs
+
+| Assistant | Where a scheduled task is created | Runs alone | Changes and sends mail in a scheduled run |
+|---|---|---|---|
+| Claude (claude.ai) | The setup offers to create it at its end; or left sidebar → Scheduled → New task. Hourly is the shortest interval, and the task runs at the minute it was created | Yes, with a small test prompt. The kit's own task was started with "Run now" | Yes, with the task's permissions on "Auto" ("Automatically approve") |
+| ChatGPT | In a chat: ask for a scheduled task | Yes, with a small test prompt | Yes, after one approval in the chat, with a small test prompt |
+| Gemini | In a chat: ask for a scheduled action | Yes, with a small test prompt | No: scheduled actions refuse to change or send mail; it offers a draft |
+
+## Not tested yet
+
+ChatGPT, Gemini and Gmail with this version of the kit; a mailbox larger than the reading limit; a whole working day on the hourly schedule.
