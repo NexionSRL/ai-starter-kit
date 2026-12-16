@@ -133,11 +133,11 @@ the profile.
 
 **Round 4. My brief and the start**
 
-9. **My brief**: the hour it should arrive, a little before I start
-   work (recommend one from when I send my first emails of the day),
-   the address it goes to, and, if a calendar is connected, my
-   working hours and the times I keep free of meetings, as plain
-   rules, if my calendar shows them.
+9. **My brief**: the hour it should arrive, always a full hour
+   because the assistant runs on the hour: recommend 8:00 in the
+   morning unless I tell you another; the address it goes to; and,
+   if a calendar is connected, my working hours and the times I keep
+   free of meetings, as plain rules, if my calendar shows them.
 10. **What I am already waiting for**: the emails I sent in the 30
     days that expect an answer and have none, oldest first, with who
     and since when. The first run sets "Waiting" on them; ask me
@@ -171,7 +171,7 @@ becomes instructions.
     last 30 [or the periods I asked for]. No "Waiting" on: [the
     sent emails I left out, or "none"]
   - My voice: [greeting, sign-off, length, tone]
-  - Brief: every day at [hour and time zone], to [my address]
+  - Brief: every day at [full hour and time zone], to [my address]
   - Calendar rules: [working hours and times kept free, or "none"]
 
   [The tags table I agreed to, without the count column.]
@@ -418,13 +418,16 @@ part 2 is complete and unchanged.
 After the code block, in at most eight lines: open a new chat in
 this same assistant with the same mailbox connected and paste the
 prompt with the words "dry run" after it; then run it for real and
-check the result; then schedule it every hour: if you can create a
-scheduled task here, offer to create it with the prompt above,
-otherwise tell me where (Claude: Scheduled → New task, Hourly,
-"Automatically approve" on); from then on I open my mail on the tag
-"Needs me"; what you learn is kept in the draft "AI assistant: my
-rules", which I must not delete; to change the tags or who gets
-what, I run this setup again.
+check the result; then schedule it every hour, on the hour: if you
+can create a scheduled task here, offer to create it with the
+prompt above at minute 00 of every hour; if your tool moves a task
+set for minute 00 to another minute, as Claude does, set it to
+minute 01, which it keeps; tell me the minute it runs at. Otherwise
+tell me where (Claude: Scheduled → New task, Hourly, "Automatically
+approve" on). From then on I open my mail on the tag "Needs me";
+what you learn is kept in the draft "AI assistant: my rules", which
+I must not delete; to change the tags or who gets what, I run this
+setup again.
 ```
 <!-- prompt:end -->
 

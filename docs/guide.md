@@ -25,11 +25,11 @@ Open another new chat in the same assistant, with the same mailbox connected, an
 
 ## Schedule it every hour
 
-- **Claude:** at the end of the setup it offers to create the task for you; or claude.ai → left sidebar → Scheduled → New task, paste the prompt and set the trigger to Hourly. Either way, open the task and check that "Automatically approve" is on, so the run does not stop to ask.
+- **Claude:** at the end of the setup it offers to create the task for you, at one minute past every hour; or claude.ai → left sidebar → Scheduled → New task, paste the prompt and set the trigger to Hourly. A task made in that form runs every hour at the minute you created it; to have it on the hour, ask Claude in a chat to move it to minute 01 (Claude does not keep minute 00 for an hourly task). Either way, open the task and check that "Automatically approve" is on, so the run does not stop to ask.
 - **ChatGPT:** paste the prompt in a chat and ask it to run it every hour. A scheduled run may wait for an approval in the chat before it changes anything; when it asks, allow it for the conversation rather than once.
 - **Gemini:** paste the prompt in a chat and ask it to run it every hour. Scheduled actions in Gemini refuse to change or send mail, so check that the run still tags and archives; the brief stays in the chat.
 
-The brief comes with the first run at or after the hour you chose: a task that runs at twenty past every hour sends a 7:30 brief at 8:20.
+The assistant is meant to run on the hour, and your brief is set for a full hour, 8:00 in the morning unless you chose another: it comes with the run of that hour. With Claude the run starts at one minute past, so the 8:00 brief reaches you a few minutes after 8:00.
 
 ## Work from the tag "Needs me"
 

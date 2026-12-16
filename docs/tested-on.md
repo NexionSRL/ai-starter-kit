@@ -11,7 +11,7 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 - **Second run, by hand,** after three new emails, three sent ones and two of the assistant's drafts removed: about two minutes. It sorted only the new emails, took "Waiting" off the question that was answered, wrote a new forward draft to the colleague a reply named, noted the two things the owner had done himself, and sent no second brief.
 - **Corrections in the chat:** two became rules in the memory draft, one tag came off two emails, and one of the assistant's own drafts was deleted on request (it went to Deleted Items).
 - **Setup run again** (about six minutes): it found the memory draft, said how the tags had worked, and proposed only what to change: the rule moved into the profile, one new route from what the owner had forwarded himself, one kind of draft dropped because he had deleted it twice.
-- **As a scheduled task:** at the end of the setup the assistant created the hourly task itself when asked. Started with "Run now" on a fresh mailbox, it ran in the cloud with nobody in the chat and no approval: in about five minutes it had tagged, archived, written eight drafts and its memory, and sent no brief, because the hour of the brief had not come.
+- **As a scheduled task:** at the end of the setup the assistant created the hourly task itself when asked. Started with "Run now" on a fresh mailbox, it ran in the cloud with nobody in the chat and no approval: in about five minutes it had tagged, archived, written eight drafts and its memory, and sent no brief, because the hour of the brief had not come. The next run started by itself at its minute: in about two minutes it sorted only the two emails that had arrived since, wrote one forward draft and rewrote the same memory draft, again without a brief. Its report was five lines, not the one line the prompt asks for.
 
 ## Which assistant, which mailbox
 
@@ -27,10 +27,10 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 
 | Assistant | Where a scheduled task is created | Runs alone | Changes and sends mail in a scheduled run |
 |---|---|---|---|
-| Claude (claude.ai) | The setup offers to create it at its end; or left sidebar → Scheduled → New task. Hourly is the shortest interval, and the task runs at the minute it was created | Yes, with a small test prompt. The kit's own task was started with "Run now" | Yes, with the task's permissions on "Auto" ("Automatically approve") |
+| Claude (claude.ai) | The setup offers to create it at its end; or left sidebar → Scheduled → New task. Hourly is the shortest interval. Asked for minute 00, Claude moves an hourly task to the minute it was created (its scheduling tool says so: tasks are spread over the hour); asked for minute 01, it keeps it. "Hourly" in the form has no minute to choose | Yes: the kit's own task started by itself at its minute | Yes, with the task's permissions on "Auto" ("Automatically approve") |
 | ChatGPT | In a chat: ask for a scheduled task | Yes, with a small test prompt | Yes, after one approval in the chat, with a small test prompt |
 | Gemini | In a chat: ask for a scheduled action | Yes, with a small test prompt | No: scheduled actions refuse to change or send mail; it offers a draft |
 
 ## Not tested yet
 
-ChatGPT, Gemini and Gmail with this version of the kit; a mailbox larger than the reading limit; a whole working day on the hourly schedule.
+ChatGPT, Gemini and Gmail with this version of the kit; a mailbox larger than the reading limit; a whole working day on the hourly schedule; the brief sent by a scheduled run; the setup creating the task at one minute past the hour, as its text asks since 16 December.
