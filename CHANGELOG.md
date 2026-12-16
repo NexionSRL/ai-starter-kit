@@ -1,12 +1,12 @@
 # Changelog
 
-Versions are git tags; each release carries the prompts and the skills built from this version of `prompts/`.
+Versions are git tags; each release carries the prompt and the skill built from this version of the README.
 
 ## Unreleased
 
 First public version of the kit.
 
-- One prompt, the setup (`prompts/email-setup.md`). It runs once in a chat, reads the last 30 days of the mailbox (or the newest 300 received and 50 sent emails, if there are more), changes nothing, asks four short rounds of questions with a recommended answer to each, and writes the owner's own run prompt: their profile followed by a fixed part that is the same for everyone.
+- One prompt, the setup, in the README. It runs once in a chat, reads the last 30 days of the mailbox (or the newest 300 received and 50 sent emails, if there are more), changes nothing, asks four short rounds of questions with a recommended answer to each, and writes the owner's own run prompt: their profile followed by a fixed part that is the same for everyone.
 - The run prompt is scheduled every hour. It tags the new mail, writes the reply and forward drafts the owner asked for, sets "Waiting" on sent mail that expects an answer and takes it off when the answer arrives. The first run at or after the hour of the brief also emails the owner a brief, once a day.
 - Five state tags as a preset: "Needs me", "Undecided", "Suspicious", "AI Draft", "Waiting". The setup suggests "News", "Finance" or a tag for notifications only when the mailbox calls for them. Tags are Outlook categories or Gmail labels, never folders, and the owner's own categories are never changed.
 - Forward drafts by rule: the setup proposes who on the team gets which mail. Every forward ends with a line that lets the recipient say it is not for them; such a reply gets a new forward draft to the person it names.

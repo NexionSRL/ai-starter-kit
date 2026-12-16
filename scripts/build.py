@@ -1,8 +1,9 @@
-"""Build the release files from prompts/.
+"""Build the release files from the setup prompt in README.md.
 
     python3 scripts/build.py            # writes dist/
     python3 scripts/build.py notes v0.4.0   # prints the CHANGELOG section of that version
 
+The prompt is the fenced block between the lines <!-- prompt:start --> and <!-- prompt:end --> of README.md.
 dist/ gets, for every prompt in SKILLS:
   prompts/<name>.txt   the text to paste into the assistant
   <name>.skill.zip     the same text as a skill (a folder with SKILL.md) for Claude
@@ -29,19 +30,19 @@ SKILL_PREFACE = (
 
 
 def prompt_text(path: Path) -> str:
-    """The text between the first and the last ``` line of a prompt file."""
-    lines = path.read_text(encoding="utf-8").splitlines()
-    fences = [i for i, line in enumerate(lines) if line.startswith("```")]
-    if len(fences) < 2:
-        sys.exit(f"{path}: no fenced prompt found")
-    return "\n".join(lines[fences[0] + 1:fences[-1]]).strip() + "\n"
+    """The text of the fenced block between the prompt markers of the README."""
+    match = re.search(r"<!-- prompt:start -->\n```[^\n]*\n(.*?)\n```\n<!-- prompt:end -->",
+                      path.read_text(encoding="utf-8"), re.S)
+    if not match:
+        sys.exit(f"{path}: no prompt found between the prompt:start and prompt:end markers")
+    return match.group(1).strip() + "\n"
 
 
 def build():
     shutil.rmtree(DIST, ignore_errors=True)
     (DIST / "prompts").mkdir(parents=True)
     for name, description in SKILLS.items():
-        text = prompt_text(ROOT / "prompts" / f"{name}.md")
+        text = prompt_text(ROOT / "README.md")
         (DIST / "prompts" / f"{name}.txt").write_text(text, encoding="utf-8")
         skill = f"---\nname: {name}\ndescription: {description}\n---\n\n{SKILL_PREFACE}{text}"
         with zipfile.ZipFile(DIST / f"{name}.skill.zip", "w", zipfile.ZIP_DEFLATED) as z:
