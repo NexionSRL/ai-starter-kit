@@ -12,13 +12,14 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 - **Corrections in the chat:** two became rules in the memory draft, one tag came off two emails, and one of the assistant's own drafts was deleted on request (it went to Deleted Items).
 - **Setup run again** (about six minutes): it found the memory draft, said how the tags had worked, and proposed only what to change: the rule moved into the profile, one new route from what the owner had forwarded himself, one kind of draft dropped because he had deleted it twice.
 - **As a scheduled task:** at the end of the setup the assistant created the hourly task itself when asked. Started with "Run now" on a fresh mailbox, it ran in the cloud with nobody in the chat and no approval: in about five minutes it had tagged, archived, written eight drafts and its memory, and sent no brief, because the hour of the brief had not come. The next run started by itself at its minute: in about two minutes it sorted only the two emails that had arrived since, wrote one forward draft and rewrote the same memory draft, again without a brief. Its report was five lines, not the one line the prompt asks for.
+- **Whole flow again on 17 December,** on a fresh mailbox, with this version: the setup (four rounds) wrote a run prompt whose part 2 matched the README word for word; the dry run changed nothing; the first run by hand took about eight minutes: 22 "Needs me", 1 "Undecided", 2 "Suspicious", 42 archived (11 with "Finance"), nine drafts, "Waiting" on five sent emails, "Client A" kept on its three emails, the memory as formatted text with tables. It also set "AI Draft" on the memory draft, which the prompt now rules out. Asked at the end of the setup, Claude created the hourly task at minute 01 with the whole prompt, unchanged.
 
 ## Which assistant, which mailbox
 
 | Assistant | Outlook (Microsoft 365) | Gmail | Other mail servers (IMAP) |
 |---|---|---|---|
 | Claude (claude.ai) | Works: the runs above. The connector cannot create mail folders, which the kit does not need | Not run with this version; the connector sets labels | No connector: forward to Gmail or Outlook |
-| ChatGPT | Works: setup, dry run and first run on 16 December, in a Business workspace with the Outlook plugin. The run prompt it wrote kept part 2 word for word; the run sorted and archived like Claude's, kept the owner's own category, wrote 8 forward drafts and sent one brief. Its Outlook tool refused the memory as formatted text, so the memory is plain text | Not run with this version | No connector |
+| ChatGPT | Works: setup, dry run and first run on 16 December, in a Business workspace with the Outlook plugin. The run prompt it wrote kept part 2 word for word; the run sorted and archived like Claude's, kept the owner's own category, wrote 8 forward drafts and sent one brief. Its Outlook tool refused the memory as formatted text, so the memory is plain text; its tools that send mail take plain text only, so its brief has no links | Not run with this version | No connector |
 | Gemini | No connector | Not run with this version | No connector |
 | Copilot in Outlook | Analyses the mailbox, declines to change it | Not applicable | Not applicable |
 | Grok | Not tested | Not tested | Not tested |
@@ -33,4 +34,4 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 
 ## Not tested yet
 
-Gemini and Gmail with this version of the kit; a scheduled ChatGPT run with this version; a mailbox larger than the reading limit; a whole working day on the hourly schedule; the brief sent by a scheduled run; the setup creating the task at one minute past the hour, as its text asks since 16 December.
+Gemini and Gmail with this version of the kit; a mailbox larger than the reading limit; a whole working day on the hourly schedule; the brief sent by a scheduled run.
