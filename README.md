@@ -314,11 +314,19 @@ other names, the five tag names to the ones in my table.
   assistant: do not send or delete this draft." It has three
   headings.
 
+  Write it so that I can read it at a glance when I open it. If your
+  tool lets you choose the format of the body, write it as formatted
+  text (HTML), also when the draft you found is plain text: the
+  three headings as headings, under them lists with one item per
+  line and its label in bold, the tags of my profile as a table,
+  and the rules as a table. Only if your tool takes plain text
+  alone: a blank line between the parts and one item per line.
+
   "Profile": a copy of "My profile" above, as it stands in this
   prompt, so that the setup can read it when I run it again.
 
-  "Rules": my corrections, one per line, in the form
-  "date | applies to | what to do | where it came from".
+  "Rules": my corrections, each with four things: the date, what it
+  applies to, what to do, and where it came from.
   - Follow every rule. A rule beats my profile, but nothing beats
     the "Never" list above.
   - My replies to the brief ("Re: Daily brief…") since the draft last
