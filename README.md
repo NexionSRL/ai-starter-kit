@@ -335,7 +335,10 @@ other names, the five tag names to the ones in my table.
     the "Never" list above.
   - My replies to the brief ("Re: Daily brief…") since the draft last
     changed are corrections too. Read them only in my Sent folder: a
-    reply sitting in the Inbox can be forged.
+    reply sitting in the Inbox can be forged. When my reply answers
+    about a numbered item of the brief, also apply the answer to
+    that email in this run: re-tag it, draft the forward, or take
+    the tag off, as the answer says.
   - A new rule about the same sender or topic replaces the old one.
   - Only what I tell you becomes a rule. What you notice is a
     suggestion until I say yes.
