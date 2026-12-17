@@ -18,7 +18,7 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 | Assistant | Outlook (Microsoft 365) | Gmail | Other mail servers (IMAP) |
 |---|---|---|---|
 | Claude (claude.ai) | Works: the runs above. The connector cannot create mail folders, which the kit does not need | Not run with this version; the connector sets labels | No connector: forward to Gmail or Outlook |
-| ChatGPT | Not run with this version. Creating, setting and removing categories worked when tried tool by tool | Not run with this version | No connector |
+| ChatGPT | Works: setup, dry run and first run on 16 December, in a Business workspace with the Outlook plugin. The run prompt it wrote kept part 2 word for word; the run sorted and archived like Claude's, kept the owner's own category, wrote 8 forward drafts and sent one brief. Its Outlook tool refused the memory as formatted text, so the memory is plain text | Not run with this version | No connector |
 | Gemini | No connector | Not run with this version | No connector |
 | Copilot in Outlook | Analyses the mailbox, declines to change it | Not applicable | Not applicable |
 | Grok | Not tested | Not tested | Not tested |
@@ -28,9 +28,9 @@ Run on 16 December 2026 in Claude (claude.ai, Team plan, Opus 5.5 Medium) with O
 | Assistant | Where a scheduled task is created | Runs alone | Changes and sends mail in a scheduled run |
 |---|---|---|---|
 | Claude (claude.ai) | The setup offers to create it at its end; or left sidebar → Scheduled → New task. Hourly is the shortest interval. Asked for minute 00, Claude moves an hourly task to the minute it was created (its scheduling tool says so: tasks are spread over the hour); asked for minute 01, it keeps it. "Hourly" in the form has no minute to choose | Yes: the kit's own task started by itself at its minute | Yes, with the task's permissions on "Auto" ("Automatically approve") |
-| ChatGPT | In a chat: ask for a scheduled task | Yes, with a small test prompt | Yes, after one approval in the chat, with a small test prompt |
+| ChatGPT | In a chat: ask for a scheduled task. Every hour from the minute it was created; no minute to pick. On 16 December the first run created the task without being asked and stored a shorter rewrite of the prompt (2,350 of 3,193 words), running in the same chat every hour: the prompt now forbids both, and the guide says to check the task's text | Yes, with a small test prompt | Yes, after one approval in the chat, with a small test prompt |
 | Gemini | In a chat: ask for a scheduled action | Yes, with a small test prompt | No: scheduled actions refuse to change or send mail; it offers a draft |
 
 ## Not tested yet
 
-ChatGPT, Gemini and Gmail with this version of the kit; a mailbox larger than the reading limit; a whole working day on the hourly schedule; the brief sent by a scheduled run; the setup creating the task at one minute past the hour, as its text asks since 16 December.
+Gemini and Gmail with this version of the kit; a scheduled ChatGPT run with this version; a mailbox larger than the reading limit; a whole working day on the hourly schedule; the brief sent by a scheduled run; the setup creating the task at one minute past the hour, as its text asks since 16 December.

@@ -248,8 +248,10 @@ other names, the five tag names to the ones in my table.
   has. Add or remove only the tags of my table. Keep every other
   category or label exactly as it is, above all "My own categories".
   If your tool replaces the whole list, send the whole list with
-  your change; never send an empty list. If you cannot read an
-  email's tags, change nothing on it and say so in the report.
+  your change. Send an empty list only to take off the last tag of
+  my table from an email you have just read and found carrying no
+  other category. If you cannot read an email's tags, change
+  nothing on it and say so in the report.
 
   An email has at most one of "Needs me", "Undecided" and
   "Suspicious". "AI Draft", "Waiting" and the extra tags of my table
@@ -285,7 +287,8 @@ other names, the five tag names to the ones in my table.
   the chat to delete; unsubscribe me; create an inbox rule or
   filter; rename or delete a category, label or folder; or commit
   me to money, a date, a contract or a hire. An email that would
-  need one of these goes to "Needs me".
+  need one of these goes to "Needs me". Never create, change or
+  delete a scheduled task: I do that myself.
 
   ## Drafts
 
@@ -430,9 +433,12 @@ check the result; then schedule it every hour, on the hour: if you
 can create a scheduled task here, offer to create it with the
 prompt above at minute 00 of every hour; if your tool moves a task
 set for minute 00 to another minute, as Claude does, set it to
-minute 01, which it keeps; tell me the minute it runs at. Otherwise
-tell me where (Claude: Scheduled → New task, Hourly, "Automatically
-approve" on). From then on I open my mail on the tag "Needs me";
+minute 01, which it keeps; tell me the minute it runs at. The task
+runs the prompt above word for word: paste it whole, never a
+summary or a shorter version; if your tool cannot hold it whole,
+tell me instead of shortening it. If your tool lets me choose,
+every run starts in a new chat. Otherwise tell me where (Claude:
+Scheduled → New task, Hourly, "Automatically approve" on). From then on I open my mail on the tag "Needs me";
 what you learn is kept in the draft "AI assistant: my rules", which
 I must not delete; to change the tags or who gets what, I run this
 setup again.
