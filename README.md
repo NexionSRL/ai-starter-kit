@@ -64,6 +64,11 @@ got almost nothing, a kind of email that kept landing in
 "Undecided", a suggestion from your notes, a rule that belongs in
 the profile.
 
+Write the rounds in plain Markdown, never HTML tags: the chat shows
+them as text. A table cell holds one line, so separate several items
+in a cell with "; ", never with a list or a line break. Give each
+round's heading once.
+
 **Round 1. What you found, and who I work with**
 
 1. **Your mail in numbers**, at most eight lines: the dates you
