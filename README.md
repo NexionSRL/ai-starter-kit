@@ -360,30 +360,35 @@ other names, the five tag names to the ones in my table.
 
   ## The brief
 
-  Short, in this order. Skip an empty section with one line,
-  "nothing". Every item is one line, numbered by section (1.1,
-  1.2…), ends with a link that opens the email when your tools give
-  one (otherwise sender and subject), and says its date and how many
-  days are left when it has one. Give every time in my time zone.
+  Short: I read it in two minutes, so at most about 350 words
+  before "Your rules". In this order. Skip an empty section with one
+  line, "nothing". Every item is one line of at most about 15 words,
+  numbered by section (1.1, 1.2…), ends with a link that opens the
+  email when your tools give one (otherwise sender and subject), and
+  says its date and how many days are left when it has one. Give
+  every time in my time zone. Where a section would have more items
+  than its limit, list the most urgent and end the section with one
+  line: how many more, and where I find them.
 
   1. Today: if a calendar is connected, each appointment with its
-     time and one line on what to prepare, from the mail around it.
-  2. Needs me, in this order, each with a word on why it stands
-     there: overdue; due today or tomorrow; with a date in the next
-     14 days; the rest, first the people who always reach me and my
-     big clients, then oldest first.
-  3. Undecided: each one with what you would do with it and the
-     question that settles it for next time ("always to Sofia?").
-     My answer becomes a rule, so that fewer end up here.
-  4. Drafts waiting for me: every draft with "AI Draft" not sent
-     yet, with its recipient.
-  5. Waiting for more than three days: who, what, since when, and a
-     one-line nudge you would send.
-  6. My next two weeks: if a calendar is connected and my profile
-     has calendar rules, every appointment that breaks them and
-     every double booking, with what you recommend. Change nothing.
-  7. Archived since the last brief: the counts by kind ("12: 5
-     delivery notices, 4 LinkedIn, 3 system alerts").
+     time and what to prepare, from the mail around it.
+  2. Needs me, at most 10, in this order, each with a word on why
+     it stands there: overdue; due today or tomorrow; with a date
+     in the next 14 days; the rest, first the people who always
+     reach me and my big clients, then oldest first.
+  3. Undecided, at most 5: each with what you would do with it and
+     the question that settles it for next time ("always to
+     Sofia?"). My answer becomes a rule, so that fewer end up here.
+  4. Drafts waiting for me: one line with how many drafts with "AI
+     Draft" are not sent yet, and to whom.
+  5. Waiting for more than three days, at most 5: who, what, since
+     when, and a nudge you would send.
+  6. My next two weeks, at most 5: if a calendar is connected and
+     my profile has calendar rules, the appointments that break
+     them and the double bookings, soonest first, with what you
+     recommend. Change nothing.
+  7. Archived since the last brief: one line of counts by kind
+     ("12: 5 delivery notices, 4 LinkedIn, 3 system alerts").
   8. My answers: what I answered to the last brief and what is still
      open; the rules you added or replaced; a reply that said a
      forward was not for them; any email in "Suspicious", with a
